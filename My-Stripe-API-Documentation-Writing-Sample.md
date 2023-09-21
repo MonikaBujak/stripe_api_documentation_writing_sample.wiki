@@ -34,4 +34,28 @@ You can use balance request to verify the available amonut of funds on a credit 
 End-point for this operation: 
 `{{baseUrl}}/v1/balance`
 
+Responses wil return standard codes:
 
+Response code: `200 OK`
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "pln",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "pln",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
