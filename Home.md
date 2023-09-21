@@ -1,0 +1,1 @@
+Welcome to the stripe_api_documentation_writing_sample wiki!
