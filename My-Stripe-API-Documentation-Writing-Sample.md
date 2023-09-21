@@ -30,7 +30,7 @@ As a developer, you can use this API to:
 
 You can use balance request to verify the available amonut of funds on a credit card.
 
-GET operation is possible for this request.
+`GET` operation is possible for this request.
 End-point for this operation: 
 `{{baseUrl}}/v1/balance`
 
